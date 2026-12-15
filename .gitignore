@@ -1,0 +1,8 @@
+# Local build intermediates (bin/2048.exe is tracked for instant use)
+build/
+
+# Editor / tooling scratch files
+.vs/
+.vscode/
+*.user
+.ptc-repl-*

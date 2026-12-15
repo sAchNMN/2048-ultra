@@ -1,0 +1,8 @@
+target=      2 measured=      1.99/s reported=      1.99/s moves=5 time=2.506s
+target=      8 measured=      8.08/s reported=      7.94/s moves=13 time=1.610s
+target=     64 measured=     64.02/s reported=     63.85/s moves=103 time=1.609s
+target=    500 measured=    500.10/s reported=    500.00/s moves=801 time=1.602s
+target=   1024 measured=   1021.73/s reported=   1023.99/s moves=1645 time=1.610s
+target=   4096 measured=   3856.97/s reported=   4049.83/s moves=6225 time=1.614s
+target=   8192 measured=   7203.83/s reported=   8190.83/s moves=11531 time=1.601s
+target=      0 measured=  43663.98/s reported= 107530.14/s moves=65833 time=1.508s

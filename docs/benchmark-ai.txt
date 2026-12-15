@@ -1,0 +1,7 @@
+policy=expectimax budget=10000us games=5 seed=11 tt=19 weights: empty=2.70 smooth=0.10 mono=1.00 logsum=1.00 maxexp=0.00 merges=0.00 corner=0.00 snake=0.00 decay=0.86 gain=0.0000
+game  1: score=  36196 tile=  2048 moves= 1869 time=  18.80s depth: 1:1 2:28 3:1508 4:261 5:53 6:12 7:5 8:1
+game  2: score=  36556 tile=  2048 moves= 1902 time=  19.02s depth: 2:20 3:1398 4:361 5:67 6:30 7:10 8:6 9:1
+game  3: score=  35576 tile=  2048 moves= 1828 time=  18.39s depth: 2:3 3:1497 4:290 5:28 6:1 7:3 8:4 9:1 10:1
+game  4: score=  60492 tile=  4096 moves= 2813 time=  28.28s depth: 2:12 3:2083 4:589 5:79 6:35 7:6 8:5 9:3 10:1
+game  5: score=  16580 tile=  1024 moves=  991 time=   9.96s depth: 2:3 3:863 4:86 5:13 6:8 7:5 8:4 9:6 10:2 11:1
+SUMMARY 2048=4/5 4096=1/5 8192=0/5 avgScore=37080 bestTile=4096 avgMoves=1881 avgMsPerMove=10.044
